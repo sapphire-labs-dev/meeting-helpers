@@ -26,13 +26,13 @@
   },
   "dependencies": {
     "@sapphirelabs/ui": "^0.1.1",
-    "astro": "^7.4.12",
+    "astro": "^7.4.13",
     "pdfjs-dist": "^6.5.438"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^24.19.2",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
